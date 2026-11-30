@@ -1,0 +1,52 @@
+# Preserve uploaded file bytes; large material files use Git LFS.
+* -text
+"逸学课程资料整理/_待确认/大学物理待确认/第四版大学物理学答案.pdf" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/_待确认/数学分析待确认/卓里奇数分第七版第一卷.pdf" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/_待确认/数学分析待确认/卓里奇数分第七版第二卷.pdf" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/_待确认/程序设计待确认/程序设计.zip" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/_待确认/课程归属待确认/(算是别人整理的笔记）(1).pdf" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/_待确认/课程归属待确认/学海浮舟2023年版抢救版大一下学期 (1)(1).pdf" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/_待确认/课程归属待确认/数学电子技术基础全程导学及习题全解(1).pdf" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/_待确认/高等数学待确认/同济七版上册.pdf" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/_待确认/高等数学待确认/同济七版下册.pdf" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/_待确认/高等数学待确认/斯米尔诺夫高等数学   第4卷   第2分册.pdf" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/_待确认/高等数学待确认/斯米尔诺夫高等数学  第2卷  第1分册.pdf" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/_待确认/高等数学待确认/斯米尔诺夫高等数学  第2卷  第2分册.pdf" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/_待确认/高等数学待确认/斯米尔诺夫高等数学  第3卷  第3分册.pdf" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/_待确认/高等数学待确认/斯米尔诺夫高等数学  第4卷  第1分册.pdf" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/_待确认/高等数学待确认/斯米尔诺夫高等数学 第1卷.pdf" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/_待确认/高等数学待确认/斯米尔诺夫高等数学 第2卷 第3分册.pdf" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/中国近现代史纲要/习题与作业/《近现代史》（2021版）笔记和课后习题详解.pdf" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/中国近现代史纲要/其他资料/《中国近代史纲要》（2023版）.pdf" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/中国近现代史纲要/课件与讲义/01 上编 综述 风云变化的八十年.pptx" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/中国近现代史纲要/课件与讲义/04 第三章  辛亥革命与君主专制制度的终结.pptx" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/中国近现代史纲要/课件与讲义/06 第四章  开天辟地的大事变版.pptx" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/中国近现代史纲要/课件与讲义/08 第六章  中华民族的抗日战争.pptx" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/中国近现代史纲要/课件与讲义/10 下编 综述 辉煌的历史进程.pptx" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/中国近现代史纲要/课件与讲义/11 第八章  社会主义基本制度在中国的确立.pptx" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/中国近现代史纲要/课件与讲义/12 第九章  社会主义建设在探索中曲折发展.pptx" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/中国近现代史纲要/课件与讲义/13 第十章  中国特色社会主义的开创与接续发展.pptx" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/中国近现代史纲要/课件与讲义/14 第十一章  中国特色社会主义进入新时代.pptx" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/习近平新时代中国特色社会主义思想概论/其他资料/习概-1.mp3" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/习近平新时代中国特色社会主义思想概论/其他资料/习概-10.mp3" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/习近平新时代中国特色社会主义思想概论/其他资料/习概-11.mp3" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/习近平新时代中国特色社会主义思想概论/其他资料/习概-12.mp3" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/习近平新时代中国特色社会主义思想概论/其他资料/习概-13.mp3" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/习近平新时代中国特色社会主义思想概论/其他资料/习概-14.mp3" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/习近平新时代中国特色社会主义思想概论/其他资料/习概-2.mp3" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/习近平新时代中国特色社会主义思想概论/其他资料/习概-3.mp3" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/习近平新时代中国特色社会主义思想概论/其他资料/习概-4.mp3" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/习近平新时代中国特色社会主义思想概论/其他资料/习概-5.mp3" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/习近平新时代中国特色社会主义思想概论/其他资料/习概-6.mp3" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/习近平新时代中国特色社会主义思想概论/其他资料/习概-7.mp3" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/习近平新时代中国特色社会主义思想概论/其他资料/习概-8.mp3" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/习近平新时代中国特色社会主义思想概论/其他资料/习概-9.mp3" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/习近平新时代中国特色社会主义思想概论/其他资料/习近平新时代中国特色社会主义思想概论9787040610536高等教育出版社2023.pdf" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/大学物理（医）/教材与参考书/医用物理学第二版.pdf" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/思想道德与法治/其他资料/《思想道德与法制》（2023版）.pdf" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/思想道德与法治/其他资料/【脑图】1000题对应毛中特部分.pdf" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/思想道德与法治/教材与参考书/2021年版思想道德与法治教材.pdf" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/数学分析（二）/教材与参考书/数学分析教程(第3版下册)__常庚哲, 史济怀.pdf" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/概率统计/教材与参考书/概率论与数理统计.pdf" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/程序设计（C语言）/教材与参考书/C Primer Plus第6版-中文版_.pdf" filter=lfs diff=lfs merge=lfs -text
+"逸学课程资料整理/程序设计（C语言）/教材与参考书/C和指针.pdf" filter=lfs diff=lfs merge=lfs -text

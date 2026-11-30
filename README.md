@@ -54,3 +54,22 @@ templates/                索引与批次报告模板
 - 网页上传单个文件通常上限 25 MiB，普通 Git 单文件上限 100 MiB。大文件或仓库体积增长时，由管理员统一决定 Git LFS 或对象存储方案，不得自行迁移或压缩至不可读。参见 [GitHub 大文件说明](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github)。
 
 详细规范以 `AGENTS.md` 为准。成员不得自行改变规范、课程映射或他人批次文件；发现问题提交给总协调统一修改。
+
+## 本次初始化包含的课程素材
+
+`逸学课程资料整理/` 是本次按负责人指示导入的课程资料组件，保留“课程 / 资料种类”的初步分类，以及非计算机相关课程和待确认资料。程序设计按 C 语言、C++ 区分，高等数学上、下分别归档。
+
+这部分是待后续处理和审核的素材快照，不代表已经满足本仓库正式 PDF 的命名、课程映射或人工验收要求。`materials/`、`indexes/` 与 `templates/` 仍用于后续正式成果协作；原有 AGENTS.md 不作改写，后续批次继续按其中规范执行。
+
+本次素材已由负责人明确授权全部上传。组件中的整理记录保留原始来源及本地整理结果；其中原始来源路径用于本地追溯，并不表示原始资料目录也在本仓库中。本地原始资料未修改，公开分享授权不等同于正式成果的人工验收。
+
+50 MiB 及以上的文件由 Git LFS 管理。获取完整资料请先安装 Git LFS，再执行：
+
+```bash
+git lfs install
+git clone https://github.com/alaskevin2006-del/yixue-materials-init.git
+cd yixue-materials-init
+git lfs pull
+```
+
+网页“Download ZIP”是否包含大文件实体取决于仓库设置，建议使用以上命令下载。
