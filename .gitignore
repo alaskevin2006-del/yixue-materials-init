@@ -1,0 +1,18 @@
+# 本地原始资料与中间产物
+/raw/
+/input/
+/originals/
+/work/
+/tmp/
+/ocr/
+/screenshots/
+/staging/
+/output/
+.env
+.env.*
+*.tmp
+~$*
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db
